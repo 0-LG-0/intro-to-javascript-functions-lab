@@ -35,7 +35,7 @@ Complete the exercise in the space below:
 
 
 const isAdult = (age)=> {
-    if (age >= 21) {
+    if (age >= 18) {
         return 'Adult'
     }
     else {
@@ -62,10 +62,10 @@ Complete the exercise in the space below:
 
 const isCharAVowel = (x)=> {
     if (x === 'a' || x === 'e' || x === 'i' || x === 'o' || x === 'u') {
-        return 'true'
+        return true
     }  
     else {
-        return 'false'
+        return false
     }
 }
 console.log('Exercise 3 Result:', isCharAVowel("a"));
@@ -125,10 +125,10 @@ Complete the exercise in the space below:
 
 
 const maxOfThree = (x, y, z)=> {
-    if (x > y && x > z) {
+    if (x >= y && x >= z) {
         return x
     }
-    else if (y > x && y > z){
+    else if (y >= x && y >= z){
         return y
     }
     else {
@@ -178,7 +178,7 @@ const convertTemperature = (a, b)=> {
     if (b === "F")
         return ((a - 32) *5) /9
     else {
-        return (a / 5) * 9 + 32
+        return (a * 9/5) + 32
     }
 }
     
